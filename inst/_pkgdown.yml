@@ -8,6 +8,7 @@ navbar:
   type: inverse
   left:
     - icon: fa-home
+      aria-label: Accueil
       href: index.html
     - text: "Code du livre"
       menu:
@@ -37,4 +38,5 @@ navbar:
       href: news/index.html
   right:
     - icon: fa-github
+      aria-label: GitHub
       href: https://github.com/fbertran/BioStatR

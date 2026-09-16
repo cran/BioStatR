@@ -24,8 +24,8 @@ Myriam Maumy-Bertrand, 2023, ,
 Useful links:
 \itemize{
   \item \url{https://fbertran.github.io/BioStatR/}
-  \item \url{https://github.com/fbertran/BioStatR/}
-  \item Report bugs at \url{https://github.com/fbertran/BioStatR/issues/}
+  \item \url{https://github.com/fbertran/BioStatR}
+  \item Report bugs at \url{https://github.com/fbertran/BioStatR/issues}
 }
 
 }
@@ -34,6 +34,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Frederic Bertrand \email{frederic.bertrand@lecnam.net} (\href{https://orcid.org/0000-0002-0837-8281}{ORCID})
   \item Myriam Maumy-Bertrand \email{myriam.maumy@ehesp.fr} (\href{https://orcid.org/0000-0002-4615-1512}{ORCID})
 }
 

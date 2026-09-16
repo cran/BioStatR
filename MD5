@@ -1,8 +1,8 @@
-12b3ceb9e11e2cae43003f6e76c1bf01 *DESCRIPTION
+df0079fee95a145e52a8ff3610c6b5a7 *DESCRIPTION
 12679d58f009d2f3448128c0f1786d16 *NAMESPACE
-8cf5769d508894c0acb4f5d05bc2e327 *NEWS.md
+e391ecc45f99b39fe8b64502dc26a431 *NEWS.md
 e4ded80acf7dfa7ab68ab763372476a7 *R/BioStatR-package.R
-a6285de546eeb65384e34ff77dd8cd2b *R/binom.ci.R
+92ed752301af99ebee10adee48e4fa87 *R/binom.ci.R
 ac5379b4c630ca6b16f9b64fc1e9098a *R/cvar.R
 3c11234e945b35ecb5a0ca02017db618 *R/datasets.R
 2d31ad9e99ce61d64fd6302af788768a *R/eta2.R
@@ -27,8 +27,8 @@ f70089b9ae9d18d03ad7ce30e0e71f4d *demo/Chapitre6.R
 71a0d86f2fa2d03d35d81f8384d723a3 *demo/Chapitre8.R
 6c66687b8c3146ad64b3fa631b59f897 *demo/Chapitre9.R
 f17867143adca1c2067412d31eddc669 *inst/CITATION
-e06fd6230c0bd4cd5a6e36f18f4c18e0 *inst/_pkgdown.yml
-9fcac837ef735b18304615899494969a *man/BioStatR-package.Rd
+e40084338e9104aca3fe5d7b8f3a7cb8 *inst/_pkgdown.yml
+961945da5bf42040a74e2b1422d9c085 *man/BioStatR-package.Rd
 36d9fe529578142af8439e3341c3a792 *man/Europe.Rd
 f6ac2832494756aec04f923d35e5e0cc *man/Extrait_Taille.Rd
 49f42615483c7777ef921efca31bf5cc *man/Mesures.Rd
@@ -47,7 +47,7 @@ f9dc9eed8678e47f93c3f3d72cc033bd *tests/testthat/_snaps/gg_qqplot_vdiffr/gg-qqpl
 f10d651929b93305c7db1fda07f99e56 *tests/testthat/_snaps/gg_qqplot_vdiffr/gg-qqplot-with-line.svg
 b4fd2c32a768fadd93362a490829af1b *tests/testthat/_snaps/panel_hist_vdiffr/panel-hist-in-pairs.svg
 10b61ab41e8b4e97e61866e81c805535 *tests/testthat/test_binom_ci.R
-79ba08db22a3f8a4baf92f37a0d81270 *tests/testthat/test_binom_ci_values.R
+1c39a59ce22ed7e19659b607c775654f *tests/testthat/test_binom_ci_values.R
 44332d5b069748abbe70b4b1dc0734eb *tests/testthat/test_cvar.R
 a019e7b5c9dec2c5fa7686a0f9cd1223 *tests/testthat/test_cvar_edge.R
 cfa14d2445fef81731caff1119fd8150 *tests/testthat/test_datasets.R

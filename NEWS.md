@@ -1,3 +1,7 @@
+# BioStatR 4.1.2
+
+* Fix for tests for linux-arm64
+
 # BioStatR 4.1.1
 
 * Fix for tests for M1Mac

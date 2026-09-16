@@ -46,6 +46,10 @@ binom.ci <- function (x, n, conf.level = 0.95, method = c("Wilson", "exact", "Wa
         p <- x/n
         cl <- (p + z2/2/n + c(-1, 1) * zcrit * sqrt((p * (1 - 
             p) + z2/4/n)/n))/(1 + z2/n)
+        if (x == 0)
+            cl[1] <- 0
+        if (x == n)
+            cl[2] <- 1
         if (x == 1) 
             cl[1] <- -log(conf.level)/n
         if (x == (n - 1)) 
@@ -55,6 +59,8 @@ binom.ci <- function (x, n, conf.level = 0.95, method = c("Wilson", "exact", "Wa
         asymp.ucl <- x/n + qnorm(1/2+conf.level/2) * sqrt(((x/n) * 
             (1 - x/n))/n)
         res <- rbind(c(ll, ul), cl, c(asymp.lcl, asymp.ucl))
+        res[, 1] <- pmax(0, res[, 1])
+        res[, 2] <- pmin(1, res[, 2])
         res <- cbind(rep(x/n, 3), res)
         switch(method, Wilson = res[2, ], exact = res[1, ], Wald = res[3, 
             ], all = res, res)
